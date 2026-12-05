@@ -1,0 +1,1 @@
+lake exe site && (cd _site && python3 -m http.server)
