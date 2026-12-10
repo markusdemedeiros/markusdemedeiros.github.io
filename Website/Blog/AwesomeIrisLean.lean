@@ -51,6 +51,7 @@ At least, the ones who aren’t in stealth 😉
 
   * Combines probabilistic separation logic with VCVio’s security oracles
 * [\[ Aristotle for C \]](https://www.harmonic.fun/news/aristotle-software-hardware-verification/) Confirmed that they use Iris-Lean.
+* [\[ Code Verification \]](https://github.com/google-deepmind/code-verification/tree/main) at Google DeepMind, used as part of the verification of Signal
 * _(unconfirmed)_ [\[ &Truth \]](https://andtruth.com/blog/shoulders-of-giants/)
 
   * On their website, they say:
