@@ -26,6 +26,7 @@ At least, the ones who aren’t in stealth 😉
 * [\[ Iris-Tutorial \]](https://github.com/suhr/iris-tutorial) A work in progress port of the Iris tutorial
 * [\[ pcOL \]](https://github.com/zilberstein/pcol-iris/tree/main) Probabilistic Concurrent Outcome Logic (pcOL)
 * [\[ Perennial \]](https://github.com/mit-pdos/perennial/tree/lean) A program logic for distributed Go programs
+  * This was later used to verify the Raft library of etcd in [\[ Holt \]](https://arxiv.org/pdf/2612.15270)
 * [\[ MachCSL \]](https://github.com/mit-pdos/xv6iris/tree/lean/MachCSL) A separation logic for verifying the correctness of an operating system
 
   > Porting to Lean. After we had finished doing all of this verification work in Rocq, we asked an agent to port the whole verification framework and proofs to Lean. This required some supervision, but far less than the original development. The resulting Lean port was about half the size of the Rocq development, in terms of lines of proof, and it compiled (checking all of the proofs) about 5x faster, through a combination of cleanup, simplifications, and better optimizations in Lean itself. (This paper, including all of the reported numbers, describes the original Rocq development.)
