@@ -26,4 +26,8 @@ def theoremProving : Category where
   name := "theorem proving"
   slug := "theorem-proving"
 
+def shapes : Category where
+  name := "shapes"
+  slug := "shapes"
+
 end Website.Cat

@@ -222,6 +222,13 @@ figure img {
 p > img:only-child {
   display: block;
   margin: 0 auto;
+  max-width: 90%;
+}
+
+/* Keep large photos inside the text column */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 /* Text colours used inside posts */

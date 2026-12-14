@@ -5,6 +5,7 @@ import Website.Front
 import Website.Preprints
 import Website.Blog
 import Website.Blog.HelloVerso
+import Website.Blog.Shapes
 import Website.Blog.AwesomeIrisLean
 import Website.Blog.NoSlop
 import Website.Blog.NycPrivacyDay

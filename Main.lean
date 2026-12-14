@@ -9,10 +9,12 @@ def website : Site := site Website.Front /
   static "stylesheet.css" ← "assets/stylesheet.css"
   static "favicon.ico" ← "assets/favicon.ico"
   static "pdf" ← "assets/pdf"
+  static "stl" ← "assets/stl"
   static "spiderworld" ← "assets/spiderworld"
   static "slotmachordle.html" ← "assets/slotmachordle.html"
   "preprints" Website.Preprints
   "blog" Website.Blog with
+    Website.Blog.Shapes
     Website.Blog.AwesomeIrisLean
     Website.Blog.NoSlop
     Website.Blog.NycPrivacyDay
