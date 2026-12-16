@@ -53,6 +53,7 @@ At least, the ones who aren’t in stealth 😉
 * [\[ Aristotle for C \]](https://www.harmonic.fun/news/aristotle-software-hardware-verification/) Confirmed that they use Iris-Lean.
 * [\[ Code Verification \]](https://github.com/google-deepmind/code-verification/tree/main) at Google DeepMind, used as part of the verification of Signal
 * [\[ RefinedC-lean \]](https://github.com/OathTech/refinedc-lean) Port of RefinedC by Oath Tech.
+* [\[ SafeJIT \]](https://risemsr.github.io/blog/2026-12-07-safejit/) A verified speculating JavaScript JIT out of MSR. Verified against x86 and RISC-V following MachCSL.
 * _(unconfirmed)_ [\[ &Truth \]](https://andtruth.com/blog/shoulders-of-giants/)
 
   * On their website, they say:
